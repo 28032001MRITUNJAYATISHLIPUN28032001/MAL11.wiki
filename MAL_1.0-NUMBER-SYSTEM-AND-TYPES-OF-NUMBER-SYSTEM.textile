@@ -1,5 +1,7 @@
 *_NUMBER SYSTEM:_*
-Number system means a user use some kind of numbers to understand itself or you can say user try to understand what others give to him and he understand by using its own number system. Example like computer only understand Binary language which contain only 0 and 1, so whenever we give some instruction to a system he can not understand the high-level language so he translate the high-level language to low level language which means he convert the human understandable language into binary number system.
+In this world number system is very important to every system. Every system use number system to communicate with other system and human, also a system when he present some information to a user the system first show the numbers which is not understandable by human so humans added a translator who translate the number into human readable language(high-level language). And when user send some information to a system the information was translated by translator and gives setup numbers which can only understandable by system. there are so many kind of number system and in a particular number system there are two parameters are there 
+A. Base
+B. Range
 Basically there are 4 types of number system
 👉 BINARY NUMBER SYSTEM
 👉 DECIMAL NUMBER SYSTEM
